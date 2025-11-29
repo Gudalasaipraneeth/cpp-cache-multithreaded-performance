@@ -1,0 +1,30 @@
+
+--- Benchmark Results ---
+getItem Calls: 313805664
+getItem Avg Time: 0.00330753 ms
+getItem Max Time: 51.855 ms
+getItem Min Time: 8.1e-05 ms
+--------------------------------------------------
+add Calls: 34867296
+add Avg Time: 0.00416722 ms
+add Max Time: 47.6871 ms
+add Min Time: 0.00011 ms
+--------------------------------------------------
+contains Calls: 7748288
+contains Avg Time: 0.00333699 ms
+contains Max Time: 42.6686 ms
+contains Min Time: 8.3e-05 ms
+--------------------------------------------------
+remove Calls: 34867296
+remove Avg Time: 0.00330648 ms
+remove Max Time: 46.6965 ms
+remove Min Time: 7.6e-05 ms
+--------------------------------------------------
+clear Calls: 1
+clear Avg Time: 6.65444 ms
+clear Max Time: 6.65444 ms
+clear Min Time: 6.65444 ms
+--------------------------------------------------
+Initial Load Time: 0.259678 ms
+Total Component Calls: 391288545
+Total Test Time: 59.4637 s

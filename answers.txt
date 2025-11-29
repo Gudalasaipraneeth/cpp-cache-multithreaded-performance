@@ -1,0 +1,14 @@
+1. What degree of parallelism yields optimal throughput? Why?
+
+Answer: Optimal throughput was observed around 10 to 20 threads.
+Why: At low thread counts (1), the CPU is underutilized. As threads increase to 10-20, we saturate the available CPU cores and maximize parallel execution. Beyond this point (50+ threads), the overhead of context switching and lock contention (threads fighting for access to the cache's internal data structures) begins to outweigh the benefits of parallelism, causing throughput to plateau or decrease.
+
+2. What sleep interval yields optimal throughput?
+
+Answer: 0 ms (no sleep) yields the optimal throughput.
+Why: Any sleep interval forces threads to pause execution, directly reducing the number of operations they can perform per second. Even a 1ms sleep is massive compared to the microsecond-scale execution time of a cache operation, causing a drastic drop in performance (from ~10M to ~1.7M calls/sec).
+
+3. What happens if you preload only 500 items? Why?
+
+Answer: Throughput increases (from ~10.5M to ~12.2M calls/sec).
+Why: The benchmark requests keys in the range 1–1000. If only 1–500 are preloaded, then 50% of the getItem calls (for keys 501–1000) result in a "cache miss" (item not found). Handling a miss is often faster than a hit because the system simply returns null or false immediately after checking the index, without needing to retrieve, copy, or deserialize the actual value object, thus saving CPU cycles.

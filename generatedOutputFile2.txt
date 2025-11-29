@@ -1,0 +1,94 @@
+Starting Benchmark...
+Duration: 60s, Threads: 100, Type: static
+Phase 1: Preloading 1000 items...
+Load Time: 0.245126 ms
+
+--- Benchmark Results ---
+getItem Calls: 271327806
+getItem Avg Time: 0.00462329 ms
+getItem Max Time: 97.4545 ms
+getItem Min Time: 8.1e-05 ms
+--------------------------------------------------
+add Calls: 30147534
+add Avg Time: 0.00573143 ms
+add Max Time: 84.0884 ms
+add Min Time: 0.000102 ms
+--------------------------------------------------
+contains Calls: 6699452
+contains Avg Time: 0.0046586 ms
+contains Max Time: 47.9182 ms
+contains Min Time: 8.3e-05 ms
+--------------------------------------------------
+remove Calls: 30147534
+remove Avg Time: 0.00450995 ms
+remove Max Time: 59.1999 ms
+remove Min Time: 7.9e-05 ms
+--------------------------------------------------
+clear Calls: 1
+clear Avg Time: 6.30715 ms
+clear Max Time: 6.30715 ms
+getItem Min Time: 8.1e-05 ms
+--------------------------------------------------
+add Calls: 30147534
+add Avg Time: 0.00573143 ms
+add Max Time: 84.0884 ms
+add Min Time: 0.000102 ms
+--------------------------------------------------
+contains Calls: 6699452
+contains Avg Time: 0.0046586 ms
+contains Max Time: 47.9182 ms
+contains Min Time: 8.3e-05 ms
+--------------------------------------------------
+remove Calls: 30147534
+remove Avg Time: 0.00450995 ms
+remove Max Time: 59.1999 ms
+remove Min Time: 7.9e-05 ms
+--------------------------------------------------
+clear Calls: 1
+clear Avg Time: 6.30715 ms
+clear Max Time: 6.30715 ms
+add Avg Time: 0.00573143 ms
+add Max Time: 84.0884 ms
+add Min Time: 0.000102 ms
+--------------------------------------------------
+contains Calls: 6699452
+contains Avg Time: 0.0046586 ms
+contains Max Time: 47.9182 ms
+contains Min Time: 8.3e-05 ms
+--------------------------------------------------
+remove Calls: 30147534
+remove Avg Time: 0.00450995 ms
+remove Max Time: 59.1999 ms
+remove Min Time: 7.9e-05 ms
+--------------------------------------------------
+clear Calls: 1
+clear Avg Time: 6.30715 ms
+clear Max Time: 6.30715 ms
+contains Avg Time: 0.0046586 ms
+contains Max Time: 47.9182 ms
+contains Min Time: 8.3e-05 ms
+--------------------------------------------------
+remove Calls: 30147534
+remove Avg Time: 0.00450995 ms
+remove Max Time: 59.1999 ms
+remove Min Time: 7.9e-05 ms
+--------------------------------------------------
+clear Calls: 1
+clear Avg Time: 6.30715 ms
+clear Max Time: 6.30715 ms
+remove Calls: 30147534
+remove Avg Time: 0.00450995 ms
+remove Max Time: 59.1999 ms
+remove Min Time: 7.9e-05 ms
+--------------------------------------------------
+clear Calls: 1
+clear Avg Time: 6.30715 ms
+clear Max Time: 6.30715 ms
+--------------------------------------------------
+clear Calls: 1
+clear Avg Time: 6.30715 ms
+clear Max Time: 6.30715 ms
+clear Avg Time: 6.30715 ms
+clear Max Time: 6.30715 ms
+clear Max Time: 6.30715 ms
+clear Min Time: 6.30715 ms
